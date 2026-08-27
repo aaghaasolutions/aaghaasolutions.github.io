@@ -35,7 +35,7 @@ This website is hosted using GitHub Pages.
 
 ## Privacy
 
-For privacy enquiries or data-deletion requests, contact **aaghaasolutions@gmail.com**. The privacy policy published on this website should be reviewed and updated for each application so that it accurately reflects the application's data collection, permissions, third-party services, retention, sharing, and deletion practices.
+For privacy enquiries or data-deletion requests, contact **aaghaasolutions@gmail.com**. 
 
 ## Copyright
 
