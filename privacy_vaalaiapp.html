@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Vaalai | Aaghaa Solutions</title>
-  <meta name="description" content="Official Privacy Policy for the Vaalai Banana Merchant ERP & Supply Chain application by Aaghaa Solutions.">
+  <title>Privacy Policy — VaalaiApp | Aaghaa Solutions</title>
+  <meta name="description" content="Official Privacy Policy for VaalaiApp (com.aaghaasolutions.vaalaiapp) by Aaghaa Solutions, including Google Drive Backup (drive.file) and Google API Services User Data Policy Limited Use disclosures.">
   <style>
     :root {
       --emerald-deep: #064e3b;
@@ -12,6 +12,9 @@
       --emerald-accent: #10b981;
       --emerald-soft: #ecfdf5;
       --emerald-border: #a7f3d0;
+      --blue-soft: #eff6ff;
+      --blue-border: #bfdbfe;
+      --blue-deep: #1e3a8a;
       --gold-soft: #fef9c3;
       --gold-accent: #d97706;
       --ink-dark: #0f172a;
@@ -26,13 +29,8 @@
       --radius-md: 14px;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -52,6 +50,24 @@
       margin: 0 auto;
       padding: 28px 20px 56px;
     }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+      font-size: 13.5px;
+    }
+
+    .top-nav a {
+      color: var(--emerald-primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .top-nav a:hover { text-decoration: underline; }
 
     /* Hero Header */
     .hero {
@@ -105,7 +121,7 @@
       margin: 0 0 18px;
       font-size: 15.5px;
       color: #d1fae5;
-      max-width: 680px;
+      max-width: 720px;
     }
 
     .hero-meta {
@@ -235,36 +251,25 @@
       flex-shrink: 0;
     }
 
-    p {
-      margin: 0 0 12px;
-      font-size: 14.8px;
-    }
+    p { margin: 0 0 12px; font-size: 14.8px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin-bottom: 8px; font-size: 14.6px; }
+    li:last-child { margin-bottom: 0; }
+    li strong, p strong { color: var(--ink-dark); }
 
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      margin: 8px 0 0;
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 8px;
-      font-size: 14.6px;
-    }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
-
-    li strong, p strong {
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
       color: var(--ink-dark);
+      word-break: break-all;
     }
 
     .callout {
       margin-top: 14px;
-      padding: 13px 15px;
+      padding: 14px 16px;
       border-radius: 12px;
       background: var(--emerald-soft);
       border: 1px solid var(--emerald-border);
@@ -272,11 +277,19 @@
       color: var(--emerald-deep);
     }
 
+    .callout.blue {
+      background: var(--blue-soft);
+      border-color: var(--blue-border);
+      color: var(--blue-deep);
+    }
+
     .callout.amber {
       background: #fffbeb;
       border-color: #fde68a;
       color: #92400e;
     }
+
+    .callout a { color: inherit; font-weight: 700; }
 
     .data-table {
       width: 100%;
@@ -303,9 +316,7 @@
       vertical-align: top;
     }
 
-    .data-table tr:last-child td {
-      border-bottom: none;
-    }
+    .data-table tr:last-child td { border-bottom: none; }
 
     .btn-primary {
       display: inline-flex;
@@ -322,11 +333,8 @@
       transition: background 0.15s ease;
     }
 
-    .btn-primary:hover {
-      background: var(--emerald-deep);
-    }
+    .btn-primary:hover { background: var(--emerald-deep); }
 
-    /* Contact Box */
     .contact-card {
       background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
       border: 1px solid var(--emerald-border);
@@ -366,9 +374,7 @@
       text-decoration: none;
     }
 
-    .contact-item a:hover {
-      text-decoration: underline;
-    }
+    .contact-item a:hover { text-decoration: underline; }
 
     footer {
       text-align: center;
@@ -379,56 +385,37 @@
       color: var(--ink-muted);
     }
 
-    @media (max-width: 640px) {
-      .container {
-        padding: 16px 14px 40px;
-      }
-      .hero {
-        padding: 26px 20px;
-        border-radius: 18px;
-      }
-      .policy-card,
-      .contact-card {
-        padding: 20px 18px;
-        border-radius: 16px;
-      }
-      .data-table th,
-      .data-table td {
-        padding: 8px 10px;
-        font-size: 13px;
-      }
+    footer a {
+      color: var(--emerald-primary);
+      text-decoration: none;
+      font-weight: 600;
     }
 
-    @media print {
-      body {
-        background: #ffffff;
-      }
-      .hero {
-        background: #047857 !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-      .toc-card, .btn-primary {
-        display: none;
-      }
-      .policy-card, .contact-card, .highlight-card {
-        box-shadow: none;
-        break-inside: avoid;
-      }
+    @media (max-width: 640px) {
+      .container { padding: 16px 14px 40px; }
+      .hero { padding: 26px 20px; border-radius: 18px; }
+      .policy-card, .contact-card { padding: 20px 18px; border-radius: 16px; }
+      .data-table th, .data-table td { padding: 8px 10px; font-size: 13px; }
     }
   </style>
 </head>
 <body>
   <div class="container">
+    <div class="top-nav">
+      <a href="index.html">&larr; Back to VaalaiApp Home Page</a>
+      <a href="delete_account.html">Account &amp; Data Deletion Page</a>
+    </div>
+
     <header class="hero">
       <div class="hero-badge">Official Privacy Policy</div>
-      <h1>Vaalai — Privacy Policy</h1>
+      <h1>VaalaiApp — Privacy Policy</h1>
       <p class="hero-subtitle">
-        How <strong>Aaghaa Solutions</strong> collects, protects, and manages business, supply-chain,
-        and account data inside the <strong>Vaalai</strong> mobile and desktop application.
+        How <strong>Aaghaa Solutions</strong> collects, uses, protects, and manages business,
+        supply-chain, account, and optional Google Drive backup data inside <strong>VaalaiApp</strong>.
       </p>
       <div class="hero-meta">
-        <span><strong>Effective Date:</strong> 14 November 2026</span>
+        <span><strong>App Name:</strong> VaalaiApp</span>
+        <span><strong>Last Updated:</strong> 7 December 2026</span>
         <span><strong>Package ID:</strong> com.aaghaasolutions.vaalaiapp</span>
         <span><strong>Publisher:</strong> Aaghaa Solutions (India)</span>
       </div>
@@ -437,19 +424,19 @@
     <section class="highlights-grid" aria-label="Privacy Highlights">
       <div class="highlight-card">
         <h3 class="highlight-title">No Ads &amp; No Data Selling</h3>
-        <p class="highlight-desc">We never sell, rent, or trade your business, farmer, buyer, or financial records, and Vaalai shows zero third-party ads.</p>
+        <p class="highlight-desc">We never sell, rent, or share your business, farmer, buyer, or Google user data, and VaalaiApp shows zero third-party ads.</p>
+      </div>
+      <div class="highlight-card">
+        <h3 class="highlight-title">Least-Privilege Google Drive</h3>
+        <p class="highlight-desc">Optional Google Drive backup uses only the <code>drive.file</code> scope to access backup files created by VaalaiApp in "Vaalai Backups".</p>
       </div>
       <div class="highlight-card">
         <h3 class="highlight-title">Workspace Isolation</h3>
         <p class="highlight-desc">Each merchant business runs in an isolated workspace with role-based access for Owners, Staff, Customers, and Shops.</p>
       </div>
       <div class="highlight-card">
-        <h3 class="highlight-title">On-Demand GPS Only</h3>
-        <p class="highlight-desc">Location is accessed strictly when you tap to capture a farm plot or shop coordinate—never tracked in the background.</p>
-      </div>
-      <div class="highlight-card">
-        <h3 class="highlight-title">Encrypted &amp; Offline-First</h3>
-        <p class="highlight-desc">Passwords use 1,000-round salted SHA-256 hashing, network traffic uses HTTPS/TLS, and biometrics stay on your device.</p>
+        <h3 class="highlight-title">Encrypted &amp; User-Controlled</h3>
+        <p class="highlight-desc">Passwords use 1,000-round salted SHA-256 hashing, all traffic uses HTTPS/TLS, and you can disconnect or delete data anytime.</p>
       </div>
     </section>
 
@@ -458,12 +445,13 @@
       <div class="toc-links">
         <a href="#info-collected">1. Information We Collect</a>
         <a href="#how-we-use">2. How We Use Data</a>
-        <a href="#permissions">3. Permissions &amp; Third Parties</a>
-        <a href="#roles-sharing">4. Multi-Role Workspace Sharing</a>
-        <a href="#security-retention">5. Security &amp; Retention</a>
-        <a href="#deletion">6. Account &amp; Data Deletion</a>
-        <a href="#children">7. Children's Privacy</a>
-        <a href="#contact">8. Contact Us</a>
+        <a href="#google-drive-policy">3. Google Drive API &amp; Limited Use</a>
+        <a href="#permissions">4. Permissions &amp; Infrastructure</a>
+        <a href="#roles-sharing">5. Workspace Data Sharing</a>
+        <a href="#security-retention">6. Security &amp; Retention</a>
+        <a href="#deletion">7. Account &amp; Data Deletion</a>
+        <a href="#children">8. Children's Privacy &amp; Updates</a>
+        <a href="#contact">9. Contact Us</a>
       </div>
     </nav>
 
@@ -471,60 +459,122 @@
       <section class="policy-card" id="overview">
         <p>
           This Privacy Policy explains how <strong>Aaghaa Solutions</strong> ("we", "our", or "us") collects, uses, stores,
-          and protects information when you use the <strong>Vaalai</strong> application (available on Android and Windows desktop,
-          referred to as the "App"). By registering a business workspace or signing in to Vaalai, you agree to the practices
-          described in this policy.
+          and protects information when you use <strong>VaalaiApp</strong> (available on Android, Windows desktop, and Web,
+          package ID <code>com.aaghaasolutions.vaalaiapp</code>, referred to as "VaalaiApp" or the "App").
+          By creating a business workspace, signing in, or connecting optional Google Drive backup inside VaalaiApp,
+          you agree to the practices described in this policy.
         </p>
       </section>
 
       <section class="policy-card" id="info-collected">
         <h2><span class="sec-num">1</span> Information We Collect</h2>
-        <p>To operate an end-to-end banana procurement, wholesale billing, and ledger ERP system, Vaalai processes the following categories of data entered or authorized by you:</p>
+        <p>To operate an end-to-end banana procurement, wholesale billing, ledger, and backup system, VaalaiApp processes the following categories of data entered or explicitly authorized by you:</p>
         <ul>
-          <li><strong>Account &amp; Workspace Credentials:</strong> Business/Mandi name, owner name, phone number or staff login ID, assigned role (Owner, Office Staff, Field Staff, Customer/Farmer, or Wholesale Shop Buyer), workspace identifier, and cryptographically hashed passwords or temporary invite codes.</li>
-          <li><strong>Customer, Farm &amp; Wholesale Shop Directory:</strong> Names, mobile numbers, village/market addresses, opening balances, farm plot names, and optional GPS coordinates or Google Maps links saved for field navigation.</li>
+          <li><strong>Account &amp; Workspace Credentials:</strong> Business/Mandi name, owner name, owner email address (for password recovery and subscription/invoice notices), mobile number or staff login ID, assigned role (Owner, Office Staff, Field Staff, Customer/Farmer, or Wholesale Shop Buyer), workspace identifier, and cryptographically hashed passwords or temporary invite codes.</li>
+          <li><strong>Customer, Farm &amp; Wholesale Shop Directory:</strong> Names, mobile numbers, village/market addresses, opening balances, farm plot names, and optional GPS coordinates or Google Maps links saved on demand for field navigation.</li>
           <li><strong>Orders, Weighment &amp; Dispatch Records:</strong> Banana load orders, vehicle registration numbers, driver names and phone numbers, field writer names, banana varieties, bunch counts, gross/stem/net weights, quality splits, and harvest readiness schedules.</li>
           <li><strong>Billing, Cashbook &amp; Financial Records:</strong> Farmer Pattiyals (purchase bills), wholesale shop invoices, cashbook cash-in/cash-out entries, payment modes, batch settlement statements, profit calculations, company UPI IDs/bank details (for invoice display and QR generation), and uploaded company logos, letterheads, or bill attachments.</li>
-          <li><strong>App Version &amp; Sync Diagnostics:</strong> Installed app version/build number (for Play Store update checks) and local/cloud sync timestamps required to keep multi-device records consistent.</li>
+          <li><strong>Optional Google Account &amp; Drive Backup Data:</strong> Only if the Business Owner explicitly enables Google Drive Backup, VaalaiApp receives the connected Google account's email address (for display inside Settings) and stores/reads VaalaiApp's own <code>.vaalaibackup</code> files in the dedicated <strong>"Vaalai Backups"</strong> folder inside the user's Google Drive.</li>
+          <li><strong>App Version &amp; Sync Metadata:</strong> Installed app version/build number (for Play Store update checks) and local/cloud sync timestamps required to keep multi-device records consistent.</li>
         </ul>
       </section>
 
       <section class="policy-card" id="how-we-use">
         <h2><span class="sec-num">2</span> How We Use Your Information</h2>
         <ul>
-          <li><strong>Core ERP Operations:</strong> To record field weighments, generate A4/thermal PDFs and bills, manage customer/shop ledgers, track cashbook entries, and calculate order-level profits.</li>
-          <li><strong>Multi-Device &amp; Offline-First Sync:</strong> To store records locally on your device for offline farm work and synchronize updates across authorized devices within your merchant workspace.</li>
+          <li><strong>Core Business ERP Operations:</strong> To record field weighments, generate A4/thermal PDFs and bills, manage customer/shop ledgers, track cashbook entries, and calculate order-level profits.</li>
+          <li><strong>Multi-Device &amp; Offline-First Sync:</strong> To store records locally on your device for offline rural farm operations and synchronize updates across authorized devices within your merchant workspace.</li>
+          <li><strong>Disaster Recovery &amp; Automatic Restore Points:</strong> To create scheduled or manual compressed restore points (in Cloud Restore Points and/or the owner's optional Google Drive) so you can restore your entire business database if a device is lost, reset, or damaged.</li>
           <li><strong>Role-Based Self-Service Access:</strong> To allow authorized Field Staff, Office Staff, Farmers, and Wholesale Shop Buyers to view only the orders, bills, and statements permitted for their role.</li>
-          <li><strong>App Updates &amp; Customer Support:</strong> To check for newer official Vaalai releases on Google Play, troubleshoot technical issues, and respond to user support or backup requests.</li>
+          <li><strong>App Updates, Security &amp; Support:</strong> To check for official VaalaiApp updates on Google Play, handle owner password recovery, and respond to technical support or deletion requests.</li>
         </ul>
       </section>
 
-      <section class="policy-card" id="permissions">
-        <h2><span class="sec-num">3</span> Device Permissions &amp; Third-Party Services</h2>
-        <p>Vaalai requests only permissions directly required for user-initiated features and integrates with trusted infrastructure providers:</p>
+      <section class="policy-card" id="google-drive-policy">
+        <h2><span class="sec-num">3</span> Google Sign-In, Google Drive Backup &amp; Google API Limited Use Policy</h2>
+        <p>
+          <strong>VaalaiApp</strong> provides an optional <strong>Google Drive Backup &amp; Restore</strong> feature
+          for Business Owners who want compressed backup snapshots saved directly into their own Google Drive account.
+          This feature is disabled by default until you explicitly tap <strong>"Connect Google Drive"</strong> and grant consent.
+        </p>
+
         <table class="data-table">
           <thead>
             <tr>
-              <th>Service / Permission</th>
-              <th>Purpose in Vaalai</th>
+              <th>Aspect</th>
+              <th>How VaalaiApp Handles Google User Data</th>
             </tr>
           </thead>
           <tbody>
             <tr>
+              <td><strong>Google OAuth Scope Requested</strong></td>
+              <td><code>https://www.googleapis.com/auth/drive.file</code> (non-sensitive, least-privilege per-file scope) plus basic Google Sign-In profile email to identify which Google account is linked.</td>
+            </tr>
+            <tr>
+              <td><strong>Data Accessed</strong></td>
+              <td><strong>Only</strong> the dedicated <strong>"Vaalai Backups"</strong> folder and compressed <code>.vaalaibackup</code> files created by VaalaiApp itself. VaalaiApp <strong>cannot</strong> view, list, read, modify, or delete any other personal files or folders in your Google Drive.</td>
+            </tr>
+            <tr>
+              <td><strong>How Data Is Used</strong></td>
+              <td>Exclusively to upload compressed business backups (manual or on your chosen Daily / Every 3 Days / Weekly schedule), list your VaalaiApp restore points, download a chosen restore point when you confirm a restore, and prune old backup files exceeding your selected retention count (7, 15, or 30).</td>
+            </tr>
+            <tr>
+              <td><strong>Data Storage &amp; Transfer</strong></td>
+              <td>Your Google Drive backups are transferred directly between VaalaiApp on your device and Google's Drive API over HTTPS/TLS. VaalaiApp stores only your linked email display label and last backup timestamp in your workspace profile; Google OAuth access tokens are managed securely by Google Sign-In on your device and are never transmitted to Aaghaa Solutions servers.</td>
+            </tr>
+            <tr>
+              <td><strong>Data Sharing &amp; Third-Party Disclosure</strong></td>
+              <td>VaalaiApp does <strong>not</strong> sell, rent, share, or disclose Google user data to any third parties, advertisers, analytics networks, or data brokers under any circumstances.</td>
+            </tr>
+            <tr>
+              <td><strong>No AI / ML Training &amp; Acceptable Use</strong></td>
+              <td>VaalaiApp does <strong>not</strong> use Google Workspace APIs or Google user data to develop, improve, or train generalized AI or machine learning (ML) models. VaalaiApp is strictly a B2B banana trading and accounting application and never uses Google APIs for AI image generation or non-consensual intimate imagery (AI NCII).</td>
+            </tr>
+            <tr>
+              <td><strong>Revoking Access &amp; Deleting Drive Backups</strong></td>
+              <td>You can disconnect Google Drive anytime inside <strong>VaalaiApp &rarr; Settings &amp; Backup &rarr; Disconnect</strong>, delete any backup from VaalaiApp or directly from your Google Drive <strong>"Vaalai Backups"</strong> folder, or revoke OAuth access at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="callout blue">
+          <strong>Google API Services User Data Policy — Limited Use Disclosure:</strong><br>
+          VaalaiApp's use and transfer to any other app of information received from Google APIs will adhere to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the <strong>Limited Use</strong> requirements.
+        </div>
+      </section>
+
+      <section class="policy-card" id="permissions">
+        <h2><span class="sec-num">4</span> Device Permissions &amp; Third-Party Infrastructure</h2>
+        <p>VaalaiApp requests only permissions directly required for user-initiated features and uses trusted cloud infrastructure providers:</p>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Service / Permission</th>
+              <th>Purpose in VaalaiApp</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google Drive API (Optional)</strong></td>
+              <td>Optional direct backup upload, listing, and 1-tap restore of VaalaiApp's own <code>.vaalaibackup</code> files inside the user's <strong>"Vaalai Backups"</strong> folder using the <code>drive.file</code> scope.</td>
+            </tr>
+            <tr>
               <td><strong>Location (Precise / Approximate)</strong></td>
-              <td>Used <strong>only when tapped</strong> (e.g., "Record Customer Farm GPS" or "Get GPS" for a shop) to save coordinates for field harvesting and delivery routing. Vaalai never tracks location in the background.</td>
+              <td>Used <strong>only when tapped</strong> (e.g., "Record Customer Farm GPS" or "Get GPS" for a shop) to save coordinates for farm harvesting and delivery routing. VaalaiApp never tracks location in the background.</td>
             </tr>
             <tr>
               <td><strong>Camera, Photos &amp; Files</strong></td>
-              <td>Used only when you choose to capture, crop, compress, or attach a company logo, custom bill letterhead, or invoice receipt image, or when exporting PDF bills and backups.</td>
+              <td>Used only when you choose to capture, crop, compress, or attach a company logo, custom bill letterhead, or invoice receipt image, or when importing/exporting backup files and PDF bills.</td>
             </tr>
             <tr>
               <td><strong>Device Biometrics / Screen Lock</strong></td>
-              <td>Optional on-device fingerprint, face unlock, or device PIN prompt to unlock sensitive Company Profit views. Biometric templates remain strictly inside your Android/Windows OS and are never read or stored by Vaalai.</td>
+              <td>Optional on-device fingerprint, face unlock, or device PIN prompt to unlock sensitive Company Profit views. Biometric templates remain strictly inside your Android/Windows OS and are never read or stored by VaalaiApp.</td>
             </tr>
             <tr>
               <td><strong>Supabase Cloud Infrastructure</strong></td>
-              <td>Securely stores and synchronizes encrypted workspace snapshots, row-level operations, and hashed user login directories over HTTPS/TLS.</td>
+              <td>Securely stores and synchronizes isolated workspace snapshots, row-level operations, automatic cloud restore points, and hashed user login directories over HTTPS/TLS.</td>
             </tr>
             <tr>
               <td><strong>Cloudflare R2 Storage</strong></td>
@@ -532,66 +582,70 @@
             </tr>
             <tr>
               <td><strong>Google Play In-App Updates</strong></td>
-              <td>Checks Google Play Store availability so Android users can update to the latest release of Vaalai seamlessly.</td>
+              <td>Checks Google Play Store availability so Android users can update to the latest official release of VaalaiApp seamlessly.</td>
             </tr>
           </tbody>
         </table>
         <div class="callout">
-          <strong>Zero Advertising SDKs:</strong> Vaalai does <strong>not</strong> include third-party advertising networks or ad trackers, and does not share your business data with data brokers or marketers.
+          <strong>Zero Advertising SDKs:</strong> VaalaiApp does <strong>not</strong> include third-party advertising networks or ad trackers, and does not share your business data with data brokers or marketers.
         </div>
       </section>
 
       <section class="policy-card" id="roles-sharing">
-        <h2><span class="sec-num">4</span> Multi-Role Workspace Data Visibility</h2>
-        <p>Vaalai is a multi-user business platform where the Merchant Owner controls user accounts inside their workspace:</p>
+        <h2><span class="sec-num">5</span> Multi-Role Workspace Data Visibility</h2>
+        <p>VaalaiApp is a multi-user business platform where the Merchant Owner controls user accounts inside their workspace:</p>
         <ul>
-          <li><strong>Company Owners &amp; Office Staff:</strong> Access workspace orders, party ledgers, and cashbook entries based on assigned permissions. Company profit figures can be additionally protected by Owner PIN/Biometric lock.</li>
-          <li><strong>Field Staff:</strong> See only field orders assigned to their staff name/ID and customer weighment data, without access to wholesale shop details or company profit margins.</li>
+          <li><strong>Company Owners &amp; Office Staff:</strong> Access workspace orders, party ledgers, and cashbook entries based on assigned permissions. Backup &amp; Restore configuration and Company Profit figures are restricted to Owners (and Profit views can be additionally locked with Biometrics/PIN).</li>
+          <li><strong>Field Staff:</strong> See only field orders assigned to their staff name/ID and customer weighment data, without access to wholesale shop details, backups, or company profit margins.</li>
           <li><strong>Farmers &amp; Wholesale Shop Buyers:</strong> When provisioned by a merchant with a login, they can view <strong>only</strong> their own bills, payment receipts, and settlement statements.</li>
         </ul>
       </section>
 
       <section class="policy-card" id="security-retention">
-        <h2><span class="sec-num">5</span> Data Security &amp; Retention</h2>
+        <h2><span class="sec-num">6</span> Data Security &amp; Retention</h2>
         <ul>
-          <li><strong>Encryption &amp; Credential Protection:</strong> All cloud transmissions occur over HTTPS/TLS. User passwords and invite codes are protected using 1,000-round salted SHA-256 hashing, signed local sessions, and brute-force login lockout safeguards.</li>
-          <li><strong>Retention Period:</strong> We retain your workspace records, bills, and uploaded media for as long as your business workspace remains active or as needed for financial year accounting, cloud backups, and legal compliance.</li>
+          <li><strong>Encryption &amp; Credential Protection:</strong> All cloud and Google Drive transmissions occur over HTTPS/TLS. User passwords and invite codes are protected using 1,000-round salted SHA-256 hashing, signed local sessions, and brute-force login lockout safeguards.</li>
+          <li><strong>Backup Retention:</strong> Cloud Restore Points and Google Drive backups follow the retention limit configured by the Business Owner (7, 15, or 30 snapshots); older snapshots beyond that limit are automatically pruned.</li>
+          <li><strong>Workspace Data Retention:</strong> We retain your workspace records, bills, and uploaded media for as long as your business workspace remains active or as needed for financial year accounting, backups, and legal compliance, unless you delete them earlier.</li>
         </ul>
       </section>
 
       <section class="policy-card" id="deletion">
-        <h2><span class="sec-num">6</span> Your Rights, Account &amp; Data Deletion</h2>
+        <h2><span class="sec-num">7</span> Your Rights, Account &amp; Data Deletion</h2>
         <p>
-          You have the right to review, export (via JSON/PDF backups), correct, or request permanent deletion of your Vaalai user account, workspace snapshot, and uploaded media at any time.
+          You have full control to review, export (via <code>.vaalaibackup</code> / JSON / PDF files), correct, disconnect Google Drive,
+          or permanently delete your VaalaiApp user account, workspace snapshot, cloud restore points, and uploaded media at any time.
         </p>
         <div class="callout amber">
-          <strong>How to Request Account or Workspace Deletion:</strong><br>
-          Send an email from or referencing your registered mobile number / login ID and Workspace Code to
-          <a href="mailto:aaghaasolutions@gmail.com?subject=Vaalai%20Account%20and%20Data%20Deletion%20Request">aaghaasolutions@gmail.com</a>.
-          Verified deletion requests for active user credentials, synced cloud snapshots, and stored R2 attachments are processed within <strong>7 business days</strong> (note: business invoices shared previously with third parties or stored locally on other offline devices may need to be deleted from those devices separately).
+          <strong>How to Request Permanent Account or Workspace Deletion:</strong><br>
+          Visit our <a href="delete_account.html">Account &amp; Data Deletion Page</a> or email
+          <a href="mailto:aaghaasolutions@gmail.com?subject=VaalaiApp%20Account%20and%20Data%20Deletion%20Request">aaghaasolutions@gmail.com</a>
+          with your registered mobile number / login ID and Workspace Code. Verified deletion requests for active user credentials,
+          synced cloud snapshots, cloud restore points, and stored R2 attachments are processed within <strong>7 business days</strong>.
+          Google Drive backups stored inside your own Google Drive can be deleted directly by you from VaalaiApp or Google Drive at any time.
         </div>
-        <a class="btn-primary" href="mailto:aaghaasolutions@gmail.com?subject=Vaalai%20Account%20and%20Data%20Deletion%20Request&body=Registered%20Mobile%20Number%20/%20Login%20ID%3A%20%0AWorkspace%20Code%20(if%20known)%3A%20%0ARequest%20Type%3A%20Delete%20my%20Vaalai%20account%20and%20cloud%20data">
+        <a class="btn-primary" href="mailto:aaghaasolutions@gmail.com?subject=VaalaiApp%20Account%20and%20Data%20Deletion%20Request&body=Registered%20Mobile%20Number%20/%20Login%20ID%3A%20%0AWorkspace%20Code%20(if%20known)%3A%20%0ARequest%20Type%3A%20Delete%20my%20VaalaiApp%20account%20and%20cloud%20data">
           Request Account / Data Deletion
         </a>
       </section>
 
       <section class="policy-card" id="children">
-        <h2><span class="sec-num">7</span> Children's Privacy &amp; Policy Updates</h2>
+        <h2><span class="sec-num">8</span> Children's Privacy &amp; Policy Updates</h2>
         <p>
-          <strong>Children's Privacy:</strong> Vaalai is a B2B agricultural trading and accounting application intended strictly for adult business owners, staff, farmers, and wholesale buyers. It is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal data from children.
+          <strong>Children's Privacy:</strong> VaalaiApp is a B2B agricultural trading and accounting application intended strictly for adult business owners, staff, farmers, and wholesale buyers. It is not directed at children under 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal data from children.
         </p>
         <p>
-          <strong>Changes to This Policy:</strong> We may update this Privacy Policy periodically as new capabilities are introduced. Any updates will be published on this page with an updated Effective Date.
+          <strong>Changes to This Policy:</strong> We may update this Privacy Policy periodically as new capabilities are introduced. Any updates will be published at this URL (<code>https://aaghaasolutions.github.io/privacy_vaalaiapp.html</code>) with an updated Last Updated date.
         </p>
       </section>
 
       <section class="contact-card" id="contact">
-        <h2><span class="sec-num">8</span> Contact &amp; Grievance Officer</h2>
-        <p>If you have any questions, security concerns, or privacy requests regarding Vaalai, please contact us:</p>
+        <h2><span class="sec-num">9</span> Contact &amp; Grievance Officer</h2>
+        <p>If you have any questions, security concerns, Google Drive privacy questions, or deletion requests regarding VaalaiApp, please contact us:</p>
         <div class="contact-grid">
           <div class="contact-item">
-            <span class="label">Publisher &amp; Legal Entity</span>
-            <strong>Aaghaa Solutions</strong><br>
+            <span class="label">Application &amp; Publisher</span>
+            <strong>VaalaiApp</strong> by <strong>Aaghaa Solutions</strong><br>
             Owner: Saranya Chenniappan
           </div>
           <div class="contact-item">
@@ -613,7 +667,12 @@
     </main>
 
     <footer>
-      <p>&copy; 2026 Aaghaa Solutions. All rights reserved. &bull; Vaalai (com.aaghaasolutions.vaalaiapp)</p>
+      <p>
+        &copy; 2026 Aaghaa Solutions. All rights reserved. &bull;
+        <a href="index.html">VaalaiApp Home</a> &bull;
+        <a href="delete_account.html">Account &amp; Data Deletion</a> &bull;
+        VaalaiApp (com.aaghaasolutions.vaalaiapp)
+      </p>
     </footer>
   </div>
 </body>
